@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #111827;
+    color: white;
+}
+
+img:hover{
+    cursor: pointer;
+}
+nav{
+    padding: 20px;
+}
+nav ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    align-items: center;
+    gap: 20px;
+
+}
+nav ul li{
+    list-style: none;
+    font-size: 20px;
+}
+img[alt="menu"]{
+    padding: 20px;
+    display: none;
+}
+.hero-section div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.hero-section div p{
+    display: flex;
+    flex-direction: column;
+    
+}
+.intro-line-1{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    font-size: 30px;
+}
+.intro-line-2 {
+    font-size: 60px;
+}
+.intro-line-3 {
+    font-size: 35px;
+    color: rgb(197, 197, 89);
+}

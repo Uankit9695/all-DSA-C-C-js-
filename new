@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main()
+{
+    char alph,al;
+    for (alph='a',alph<='z',alph++)
+    {
+        for (al='a',al<=alph;al++)
+        {
+            printf("%c",al);
+        }
+        printf("\n");
+    }
+    return 0;
+}
+

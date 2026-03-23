@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document dom-3</title>
+</head>
+<body>
+    <h1>welcome in pw skills</h1>
+    <p id="js"></p>
+    <button onclick="hey()" id="jss">submit</button>
+    <script>
+        document.addEventListener("click" , hello)
+        function hello(){
+            document.getElementById("js").innerText="Namste all of you";
+        }
+        function hey(){
+            document.getElementById("jss").innerText="Namaste";
+            document.getElementById("jss").style.color="red";
+            document.getElementById("jss").style.fontSize="29px";
+            document.getElementById("jss").style.backgroundColor ="black";
+            document.getElementById("jss").style.padding="16px";
+            document.getElementById("jss").style.border="2px solid red";
+            document.getElementById("jss").style.borderRadius="20px";
+
+        }
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,146 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Red Rose', cursive;
+    box-sizing: border-box;
+    /* overflow: hidden; */
+    
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    background-image:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("pexels-maxyne-barcel-10402282\ 1.png");
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction:column;
+    justify-content: space-between;
+    /* gap: 100px; */
+    padding-top: 20px;
+    
+    
+}
+li{
+    list-style: none;
+    cursor: pointer;
+}
+a{
+    
+    color: #ffc233;
+    text-decoration: none;
+}
+button{
+    background-color: #ff505f;
+    padding: 5px 25px;
+    border: none;
+    border-radius: 10%;
+    font-weight: 600;
+    cursor: pointer;
+    width: fit-content;
+}
+button:hover{
+    background-color: white;
+    border: 1px solid black;
+    color: black;
+}
+nav{
+    
+    display: flex;
+    align-items: center;
+    font-weight: 100%;
+    justify-content: space-around;
+    
+}
+nav .logo img{
+    font-weight: 700;
+    font-size: 30px;
+    /* font-size: 100%; */
+    border-radius: 50%;
+
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    font-size: 18px;
+    font-style: normal;
+    font-family:'Red Rose', cursive ;
+    font-weight: 500;
+    line-height: 22px;
+    cursor: pointer;
+   
+}
+nav ul li:hover{
+    border: solid  1px red;
+    font-weight: 900;
+    color: black;
+    background-color: white;
+    
+
+}
+
+a{
+    display: flex;
+    align-items: center;
+    color: #ffc233;
+    text-decoration: none;
+
+}
+ .hero-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 100px;
+} 
+.hadding{
+    font-size: 40px;
+    line-height:60px ;
+    color: #ffc233;
+    text-align: center;
+    font-family:"Dela Gothic One", cursive;
+    font-weight: 500;
+    
+}
+.btns{
+    display: flex;
+    align-items: center;
+    border-radius: 10%;
+    padding: 5px 20px;
+}
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 0 ;
+    
+}
+footer ul li image{
+    height: 100px;
+    width: 100px;
+    justify-content: end;
+   
+} 
+footer .ankit p{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    color: #ffc233;
+    margin-left: 20px;
+    border: 2px solid yellow;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 20px;
+    /* background-color: white; */
+
+
+}
+
+.bottom {
+    position: absolute;
+    bottom: 20px;
+    right: 40px;
+  }
+

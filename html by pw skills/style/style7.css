@@ -1,0 +1,133 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    outline: 0%;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background-color:rgb(197, 196, 196);
+    color: gray;
+
+}
+.card{
+    background-color: rgb(216, 216, 216);
+    height: 400px;
+    width: 250px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    border-radius: 15px;
+     /* box-shadow: 0 0 5px black; use for all side shadow */
+    /* box-shadow: 5px 5px 5px rgb(0, 0, 0); */
+    /* box-shadow: -5px -5px 5px rgb(230, 22, 22); *//*it use for otherside*/
+    box-shadow: 5px 5px 5px black, -5px -5px 5px white;
+
+}
+.profileimage{
+    width: 120px;
+    margin: auto;
+    border-radius: 50%;
+    border: 5px solid rgb(247, 244, 244);
+    box-shadow: 2px 2px 2px black, -2px -2px 2px white;
+}
+.heding1{
+    font-weight: 600px;
+    color: rgb(85, 83, 83);
+    
+}
+.heding2{
+    font-weight: 500px;
+    color: rgb(106, 106, 106);
+}
+.topsection{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+.socialmedia{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.socialmedia i{
+    font-size: 25px;
+}
+.socialmedia div i:first-child{
+    color: rgb(72, 72, 191);
+    border: 4px solid rgb(247, 244, 244);
+    box-shadow: 1px 1px 1px black, -1px -1px 1px white;
+    border-radius: 50%;
+}
+.socialmedia  i:nth-child(2){
+    color: rgb(60, 60, 255);
+    border: 4px solid rgb(247, 244, 244);
+    box-shadow: 1px 1px 1px black, -1px -1px 1px white;
+    border-radius: 50%;
+}
+.socialmedia i:nth-child(3){
+    color: rgb(255, 60, 105);
+    border: 4px solid rgb(247, 244, 244);
+    box-shadow: 1px 1px 1px black, -1px -1px 1px white;
+    border-radius: 50%;
+}
+.socialmedia i:last-child{
+    color: rgb(243, 13, 13);
+    border: 4px solid rgb(247, 244, 244);
+    box-shadow: 1px 1px 1px black, -1px -1px 1px white;
+    border-radius: 50%;
+}
+
+.mybtn{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+.mybtn button{
+    padding: 3px 10px;
+    border-radius: 5px;
+    font-weight: 500px;
+    border: none;
+}
+.mybtn button:first-child{
+    
+    border: 5px solid rgb(247, 244, 244);
+    box-shadow: 2px 2px 2px black, -2px -2px 2px white;
+}
+
+.likeandcomment{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 8px;
+    gap: 20px;
+
+}
+.like{
+    display: flex;
+    align-items: center;
+     padding-right:  15px; 
+    border-right: 2px solid rgb(69, 68, 68);
+}
+.comment{
+    display: flex;
+    align-items: center;
+    padding-right: 15px;
+    border-right: 2px solid rgb(69, 68, 68);
+}
+.shere{
+    display: flex;
+    align-items: center;
+    /* padding-right: 15px; */
+}
+

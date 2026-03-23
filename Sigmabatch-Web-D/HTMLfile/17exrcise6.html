@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .nav{
+            margin: 2px 5px;
+            padding: 10px 10px;
+            border: 2px solid black;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            background-color:rgb(0, 0, 0);
+            border-radius: 5px;
+        }
+        ul{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            gap: 100px;
+        }
+        ul li{
+            list-style: none;
+           
+            border-radius: 20px;
+            padding: 0px 15px;
+            background-color: #fff;
+            
+        }
+        ul li a{
+             text-align:none; 
+            text-decoration: none;
+            color: #000000;
+           
+            
+        }
+        ul li a:hover{
+            color: rgb(255, 255, 255);
+
+        }
+        ul li:hover {
+            cursor: pointer;
+            background-color: green;
+            font-size: 20px;
+            font-weight: 500px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="logo"><img src="white-logo.png" alt="" width="100px"></div>
+        <ul>
+            <li><a href="http://127.0.0.1:5500/Sigmabatch-Web-D/HTMLfile/16exrsize5.html">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Content</a></li>
+        </ul>
+    </div>
+</body>
+</html>

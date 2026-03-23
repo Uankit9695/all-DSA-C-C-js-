@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>z-index</title>
+    <style>
+        .a{
+            height: 100px;
+            width: 100px;
+            border: 3px solid blue;
+            position: absolute;
+            top: 0%;
+            z-index: -1;
+        }
+        .b{
+            height: 80px;
+            width: 80px;
+            background-color: red;
+            position:absolute;
+            top: 0%;
+            z-index: -3;
+            
+        }
+
+    </style>
+</head>
+<body>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Esse, incidunt!</p>
+    <div class="a"></div>
+    <div class="b"></div>
+
+    
+</body>
+</html>

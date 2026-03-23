@@ -1,0 +1,49 @@
+body{
+    background-color: red;
+}
+div{
+    font-size: x-large;
+    text-align: center;
+}
+
+div::after{
+    content: "welcome to demo";
+}
+@media (max-width: 400px) and (max-width: 700px){
+    /* if the viwport is minimum 900px
+     the style is apply on it
+     */
+     body{
+        background-color: rgb(255, 255, 255);
+     }
+     div::after{
+        content: "now its  apply on 400px ";
+     }
+
+}
+@media (700px <= width <= 900px)
+/*@media (min-width: 700px) and (max-width:900px)*/{
+    /* if the viwport is minimum 900px
+     the style is apply on it
+     */
+     body{
+        background-color: rgb(150, 127, 255);
+     }
+     div::after{
+        content: "at 700px welcome ";
+     }
+
+}
+
+@media (min-width: 900px){
+    /* if the viwport is minimum 900px
+     the style is apply on it
+     */
+     body{
+        background-color: aquamarine;
+     }
+     div::after{
+        content: "now its  apply on 900px ";
+     }
+
+}

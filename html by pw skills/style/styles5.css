@@ -1,0 +1,107 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 33px 83px;
+    height: 80px;
+    background-color: rgb(0, 0, 0);
+}
+nav ul li{
+    flex-grow: 1;
+}
+img{
+    height: 42px;
+    width: 92px;
+}
+nav .image{
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+.line {
+    width: 1px;
+    height: 50px;
+    background-color: #fff;
+    margin-left: 63px;
+  }
+nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    
+}
+li a{
+    list-style: none;
+    font-size: 16px;
+    font-style: normal;
+    color: white;
+    font-family: "Poppins";
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: 400;
+}
+nav  button{
+    padding: 7px 32px;
+    background-color: #ba0cc5;
+    border: none;
+    border-radius: 6px;
+    font-family: "Poppins";
+    font-style: normal;
+    font-size: 16px;
+    font-weight: 400px;
+    /* line-height:; */
+    color:  #ffffff;
+    cursor: pointer;
+
+}
+.hero-section{
+    background-image: url("bg.png");
+    background-size: cover;
+    background-attachment: fixed;
+    height: 86.5vh;
+    text-align: center;
+    background-size: 100% 100%; 
+}
+.hero-section-dp h1{
+    
+    max-width: 846px;
+    margin: 0 auto;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 80px;
+    text-align: center;
+    line-height: 80px;
+    padding-top: 120px;
+    color: #ffffff;
+}
+.hero-section-dp p{
+    font-family: "Poppins";
+    font-weight: 500;
+    font-style: normal;
+    font-size: 30px;
+    line-height: 45px;
+    color: #ffffff;
+
+}
+.hero-section .btns button{
+    padding: 5px 22px;
+    background: #ba0cc5;
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 29px;
+    border: none;
+    border-radius: 12px;
+    color: #ffffff;
+    line-height: 45px;
+    margin-top: 45px;
+    cursor: pointer;
+    
+}

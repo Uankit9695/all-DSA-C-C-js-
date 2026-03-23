@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Positioning Text</title>
+	<style>
+		
+		.text {
+			font-size: 24px;
+			color: white;
+			background-color: black;
+			padding: 10px;
+			border-radius: 5px;
+		}
+
+		
+		.container {
+			height: 200px;
+			width: 400px;
+			background-color: lightgray;
+			position: relative;
+		}
+
+		
+		.position-static {
+			position: static;
+		}
+
+		.position-relative {
+			position: relative;
+			top: 50px;
+			left: 50px;
+		}
+
+		.position-absolute {
+			position: absolute;
+			top: 50px;
+			left: 50px;
+		}
+
+		.position-fixed {
+			position: fixed;
+			top: 50px;
+			left: 50px;
+		}
+	</style>
+</head>
+<body>
+	<div class="container">
+		<div class="text position-static">Static Position</div>
+		<div class="text position-relative">Relative Position</div>
+		<div class="text position-absolute">Absolute Position</div>
+		<div class="text position-fixed">Fixed Position</div>
+	</div>
+</body>
+</html>

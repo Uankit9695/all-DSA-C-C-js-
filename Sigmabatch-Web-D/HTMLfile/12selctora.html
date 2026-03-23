@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>selectors in css</title>
+    <style>
+        /* .box1:first-child{
+            background-color: blue;
+        } */
+        /* .box1:first-line{
+            color: green;
+        } */
+        /* .boxes *{
+            color: rgb(170, 20, 48);
+            border: 2px solid black;
+        }
+        [data-color="primary"]{
+            margin: 0px;
+            padding: 20px;
+        } */
+        /* .box:nth-child(even){
+            background-color: blue;
+        } */
+        .box:nth-last-child(1){
+            background-color: rebeccapurple;
+        }
+        /* .boxes::before{
+            content: "Hello i am ankit";
+        } */
+        .boxes::after{
+            content: "hello every one";
+        }
+        ::selection{
+            color: rgb(255, 8, 0);
+            background-color: green;
+        }
+        .box::first-letter{
+            color: peru;
+            font-size: 30px;
+        }
+        input::placeholder{
+            color: blue;
+            font-size: 12px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="boxes">
+        <div data-color="primary" class="box">i am a box 1
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Recusandae iusto quae voluptatibus dolorum amet magnam commodi natus adipisci porro facere, delectus pariatur earum ipsa reprehenderit minus ratione. Odit, consectetur magni!
+
+        </div>
+        <div class="box">i am a box </div>
+        <div class="box">i am a box </div>
+        <input type="text" placeholder="type your name">
+    </div>
+</body>
+</html>

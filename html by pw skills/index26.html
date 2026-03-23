@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animation</title>
+    <style>
+        div{
+            height: 100px;
+            width: 100px;
+            background-color: red;
+            animation-name: colorchange;
+            animation-duration: 5s;
+            animation-delay: 2s;
+            position: relative;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+        }
+        /* div:hover{
+            background-color: black;
+        } */
+        @keyframes colorchange{
+            0%{
+                background-color: crimson;
+                top: 0px;
+                left: 0px;
+                
+            }
+            25%{
+                background-color: rgb(0, 255, 183);
+                top: 0px;
+                left: 200px;
+            }
+            50%{
+                background-color: deepskyblue;
+                top: 200px;
+                left: 200px;
+            }
+            75%{
+                background-color: cornflowerblue;
+                top: 200px;
+                right: 0px;
+            }
+            100%
+            {
+                background-color: black;
+                top:0px;
+                left: 0px;
+            }
+        }
+        /* p:hover{
+            font-size: 20px;
+            color: gold;
+            background-color: rgb(255, 240, 246);
+        } */
+        #ease
+        {
+            animation-timing-function: ease;
+        }
+        #lenear{
+            animation-timing-function: linear;
+        }
+        #ease-in{
+            animation-timing-function: ease-in;
+        }
+        #ease-in-out{
+            animation-timing-function: ease-in-out;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="ease">ease</div>
+    <div id="lenear">lenear</div>
+    <div id="ease-in">ease-in</div>
+    <div id="ease-in-out">ease-in-out</div>
+
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Numquam, maxime?</p>
+    
+</body>
+</html>

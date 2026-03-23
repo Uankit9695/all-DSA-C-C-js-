@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudo-element</title>
+
+    <style>
+        p::first-line{
+            color: violet;
+        }
+        p::before
+        {
+            content: "Ankit-";
+            color: chartreuse;
+        }
+        p::after
+        {
+            content: "-Ankit";
+            color: chartreuse;
+        }
+        p::selection
+        {
+            color: lavenderblush;
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Saepe tempora nobis voluptatem unde repellendus, cum velit aspernatur eveniet dolore ipsa!
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto at, sint quidem error, sapiente ipsam consequatur excepturi iure aliquid animi voluptates et cumque saepe possimus dignissimos in voluptatem odit repellat sequi! Inventore aperiam sint sequi provident recusandae iste! Illo accusantium in veniam necessitatibus cum quibusdam! In eum dolore at necessitatibus.
+    </p>
+
+</body>
+</html>

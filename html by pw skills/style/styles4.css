@@ -1,0 +1,129 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+     overflow: hidden; 
+    font-family: "Poppins", sans-serif;
+    text-decoration: none;
+    color: black;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    /* gap: 20%; */
+    background-image: url("dNpBM6.webp");
+} 
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5% 5%;
+    height: 15vh; 
+}
+nav .hadder ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:40px;
+    
+}
+nav .hadder ul li a{
+    
+    text-align:none;
+    font-weight: 600;
+}
+nav .hadder ul li a:hover {
+    background-color: white;
+    color: black;
+    font-weight: 700; 
+}
+
+nav div button{
+    padding: 5px 25px;
+    font-weight: 500;
+    background-color: #5955b3;
+    border: none;
+    color: white;
+    font-family: "Poppins";
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    border-radius: 10px;
+    cursor: pointer;
+}
+nav div button:hover{
+    background-color: white;
+    color: #5955b3;
+    border: 1px solid  #5955b3;
+}
+.hero-section{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5% ;
+    
+}
+.hero-section-left {
+    display: flex;
+    flex-direction: column;
+    /* width: ; */
+    /* align-items: center; */
+    justify-content: center;
+    gap: 30px;
+}
+.hero-section-left h1{
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 600;
+    font-size: 64px;
+    color: #3c2f60;
+    margin-top: 8px;
+    
+}
+
+.hero-section-left h1 span{
+    color: #5955b3
+}
+.hero-section-left p{
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 600;
+    font-size: 16px;
+    /* margin-top: 28px; */
+    letter-spacing: 0.01em;
+    font-style: normal;
+    margin-top: 35px;
+
+
+}
+.hero-section-left .btns button{
+    padding: 5px 30px;
+    background-color: #5955b3;
+    font-family: "Poppins";
+    color: white;
+    border: none;
+    font-weight: 500;
+    font-size: 16px;
+    text-align: center;
+    border-radius: 10px;
+
+}
+.hero-section-left .btns button:hover{
+    background-color: white;
+    color: #5955b3;
+    border: 1px solid  #5955b3;
+}
+
+.hero-section-right img{
+    height: 400px;
+    width: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* border-radius: 50%; */
+}
+

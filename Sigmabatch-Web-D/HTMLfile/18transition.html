@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transition</title>
+    <style>
+        .contener{
+            background-color: red;
+            height: 50vh;
+            width: 40vw;
+        }
+        .box{
+            background-color: aquamarine;
+            height: 5vh;
+            width: 4vw;
+           
+            transition-duration:3s ;
+            transition-property: all;
+            transition-timing-function:ease-in-out ;
+            transition-delay:1s ;
+            
+        }
+        .tranlate{
+            transform: translateX(10vw) translateY(10vh);
+            background-color: blue;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="contener">
+        <div class="box  tranlate"></div>
+    </div>
+    
+</body>
+</html>

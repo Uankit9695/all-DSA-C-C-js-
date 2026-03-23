@@ -1,0 +1,35 @@
+body{
+    background-color: rgb(229, 35, 29);
+
+}
+.sex {
+    color: black;
+    text-align: center;
+    font-size: 60px;
+
+}
+.heading2 {
+    color:rgb(47, 0, 255);
+    font-size: 30px;
+    text-align: center;
+
+}
+.list{
+    color: aliceblue;
+    font-size: 40px;
+}
+.list2{
+    color: black;
+    font-size: 50px;
+}
+.parapgrapg
+{
+    border-image-outset: 25px;
+}
+.mf{
+    text-align: right;
+    color:blue;
+}
+.mf2{
+    color: blue;
+}

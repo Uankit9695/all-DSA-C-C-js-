@@ -1,0 +1,45 @@
+/* usiversal sselector */
+*{
+    margin: 0;
+    padding: 0;
+}
+/* element selector */
+h1{
+    color: bisque;
+    font-size: 80px;
+
+}
+/*p{
+    color: brown;
+    font-size: 25;
+}*/
+/* class selector */
+.pra{
+    color:rgb(0, 255, 34);
+    font-size: 50px;
+    
+}
+.hello{
+    font-size:60px;
+
+}
+/* idselector */
+#id2{
+    color:red;
+    background-color:whitesmoke;
+}
+#id4{
+    color:black;
+    background-color:whitesmoke;
+}
+
+
+#id1{
+    color:blue;
+    background-color: white;
+}
+#id3{
+    color:whitesmoke;
+    background-color:green;
+}
+

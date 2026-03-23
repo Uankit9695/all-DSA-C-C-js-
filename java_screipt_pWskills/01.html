@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document -Dom</title>
+</head>
+<body>
+    <ul>
+        <li>one</li>
+        <li>two</li>
+        <li>three</li>
+    </ul>
+    <script>
+        // append child
+        let title= document.createElement("h1");
+        title.className="pwskills";
+        title.style.fontSize="25px";
+        title.textContent="Pw skills , Namaste";
+        console.log(title);
+        document.body.appendChild(title);
+       // remove
+        let ul =document.querySelector("ul");
+        console.log(ul);
+        let  lists = document.querySelectorAll("li");
+        console.log(lists);
+        for(list of lists){
+            ul.removeChild(list);
+        }
+    </script>
+    
+</body>
+</html>

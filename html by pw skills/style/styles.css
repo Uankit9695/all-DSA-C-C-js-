@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    /* font-family: ; */
+    box-sizing: border-box;
+    color: black;
+    /* font-family: 'Oswald', sans-serif; */
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    background-color: #edf1fd;
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-top: 20px;
+}
+li{
+    list-style: none;
+    cursor:pointer;
+
+}
+a{
+    text-decoration: none;
+}
+button{
+    background-color: rgb(49, 114, 49);
+    padding: 4px 10px;
+    cursor:pointer;
+    color: white;
+    border-radius: 5px;
+    font-weight: 600px;
+    width: fit-content;
+    
+}
+button:hover{
+    background-color: #edf1fd;
+    color: black;
+    border: 1px solid black;
+}
+nav{
+    display: flex;
+    font-weight: 100%;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+nav .logo{
+    font-weight: 700;
+    font-size: 30px;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    font-weight: 500;
+}
+nav ul li:hover{
+    text-decoration: underline;
+    font-weight: 900;
+}
+
+.sarch-field{
+    display: flex;
+    gap: 30px;
+}
+input{
+    padding: 4px 10px;
+
+}
+.hero-section{
+    display: flex;
+    align-items: center;
+    align-items: center;
+    justify-content: center;
+    
+}
+.hero-section-left h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.hero-section-left h1 span{
+    color: rgb(41, 79, 66);
+    font-weight: 900;
+    font-size: 2.5rem;
+}
+.hero-section-left p{
+    font-weight: 500;
+
+}
+.hero-section-left p span{
+    font-weight: 700;
+    color:rgb(41, 79, 66) ;
+    font-size: 25px;
+}
+.hero-section-right{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.hero-section-right-bts{
+    align-items: center;
+    display: flex;
+
+}
+.hero-section-right img{
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+}
+footer{
+    display: flex;
+    align-items: center;
+    padding: 20px 0;
+    justify-content: space-around;
+}
+footer p {
+    font-weight: 600;
+
+}
+footer ul{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+footer ul li a i:hover{
+    color: red;
+}

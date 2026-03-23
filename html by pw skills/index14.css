@@ -1,0 +1,21 @@
+/* Desnder selector */
+main p{
+    color:chartreuse;
+    font-size: 12px;
+}
+/* chaild selector */
+h1 > p{
+    color: blue;
+}
+section~p
+{
+    color: crimson;
+}
+[target="_blank"]{
+    color: blue;
+}
+
+[alt~="pw1"]
+{
+    background:green;
+}

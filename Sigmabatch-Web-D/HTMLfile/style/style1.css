@@ -1,0 +1,216 @@
+ @import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Poppins:ital,wght@0,600;1,500;1,600&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    background-color: black;
+}
+.main{
+    background-image: url("image/bgc.jpg.jpg");
+    background-position: center  center;
+    background-size: max(1300px , 100px );
+    background-repeat: no-repeat;
+    height: 80vh;
+    position: relative;
+}
+.main .box{
+    height: 80vh;
+    width: 100%;
+    opacity:0.44 ;
+    position: absolute;
+    top: 0;
+    background-color: rgb(0, 0, 0);
+}
+nav{
+    max-width: 80vw;
+    justify-content: space-between;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    height: 62px;
+   
+}
+nav img{
+    color:red;
+    width: 130px;
+    position: relative;
+    z-index: 10;
+    
+}
+nav button{
+    position: relative;
+    z-index: 10;
+}
+.hero{
+    font-family: 'Martel Sans', sans-serif;
+    height: calc(100% - 62px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    text-align: center;
+    gap: 20px;
+    padding: 0px 15px;
+}
+.hero> :first-child{
+    font-weight: 900px;
+    font-size: 33px;
+    text-align: center;
+}
+.hero> :nth-child(2){
+    font-size: 24px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    
+}
+.hero> :nth-child(3){
+    font-size: 24px;
+    font-weight: 20px;
+    text-align: center;
+    font-family:'Times New Roman', Times, serif ;
+}
+.separation{
+    height: 7px;
+    background-color: rgb(101, 98, 98);
+}
+.btn{
+    padding: 3px 8px;
+    font-weight: bold;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.231);
+    border: 1px solid white;
+    border-radius: 4px;
+    cursor: pointer;
+
+}
+.btn-red{
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+}
+.btn-red-sm{
+    background-color: red;
+    color: white;
+}
+.hero-buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 19px;
+}
+.main input{
+    padding: 7px 101px 8px 14px ;
+    color: white;
+    font-size: 12px;
+    font-weight: 900px;
+    border-radius: 4px;
+    background-color: rgba(23,23,23,0.7);
+    border: 1px solid rgba(211, 208, 208, 0.7) ;
+}
+.first{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    margin: auto;
+    color: white;
+    height: 500px;
+    max-width: 80vw;
+    
+    
+    
+}
+.secimg{
+    position: relative;
+    gap: 20px;
+    top: 15px;
+}
+.secimg img{
+    width: 30vw;
+    position: relative;
+    z-index: 10;
+   
+}
+.secimg video{
+    position: absolute;
+    top: 51px;
+    right: 0;
+    width: 27vw;
+    
+}
+
+section.first >div{
+    display: flex;
+    flex-direction: column;
+    
+}
+section.first >div :nth-child(1){
+    font-size: 48px;
+    font-weight: bolder;
+}
+section.first >div :nth-child(2){
+    font-size: 20px;
+    font-weight: 500px;
+
+}
+.faq{
+    background-color: black;
+    color: white;
+    padding: 34px;
+
+}
+.faq h2{
+    text-align: center;
+    font-size: 28px;
+}
+.faqbox{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2d2d2d;
+    transition: all 1s ease-out;
+    color: white;
+    font-size: 15px;
+    padding: 18px;
+    max-width: 60vw;
+    margin: 10px auto;
+    cursor: pointer;
+    gap: 5px;
+}
+.faqbox:hover{
+    background-color: rgb(70, 69, 69) ;
+}
+footer{
+    color: rgb(138, 137, 137);
+    margin: auto;
+    max-width: 60vw;
+    padding: 14px;
+}
+.question{
+    padding: 34px 0;
+}
+footer .footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: rgb(255, 255, 255);
+    
+    
+    
+}
+footer .footer-item{
+    display: flex;
+    flex-direction: column;
+    gap:23px;
+    
+}
+footer .footer a{
+    font-size: 14px;
+    color:rgb(138, 137, 137);
+}

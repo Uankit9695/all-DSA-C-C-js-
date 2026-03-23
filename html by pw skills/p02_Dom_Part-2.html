@@ -1,0 +1,38 @@
+<!-- by the help of JS creting elemnet. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM part-2</title>
+</head>
+<body>
+
+    <ul>
+        <li>one</li>
+        <li>two</li>
+        <li>three</li>
+    </ul>
+
+    <script>
+        // append chiled
+        let title=document.createElement("h1");
+        title.className="pwskills";
+        title.style.fontSize="25px";
+        title.textContent="pw skills, namste";
+        console.log(title);
+        document.body.append(title);
+
+        // remove the appneschild
+
+        let ul=document.querySelector("ul");
+        console.log(ul);
+        let lists=document.querySelectorAll("li")
+        console.log(lists);
+        for(list of lists){
+            ul.removeChild(list);
+        }
+    </script>
+    
+</body>
+</html>
